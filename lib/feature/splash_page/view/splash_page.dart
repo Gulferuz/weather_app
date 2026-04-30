@@ -287,6 +287,7 @@ class _SplashPageState extends State<SplashPage> with NotificationMixin {
                     children: <Widget>[
 
                       Text(
+
                         'Forecast report',
                         style: GoogleFonts.overpass(
                           fontSize: 18,
